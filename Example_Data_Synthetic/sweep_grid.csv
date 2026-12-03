@@ -1,0 +1,4 @@
+parameter,min,max,by
+lambda_penalty,0,1,0.1
+knots_per_ma,1,6,1
+pts_per_knot,3,6,1
